@@ -2,4 +2,5 @@ from scipy.stats import loguniform as _loguniform
 
 
 def loguniform(a, b):
-    return _loguniform(10 ** a, 10 ** (a + b))
+    """TODO: Implement this function"""
+    return _loguniform(a, b)
